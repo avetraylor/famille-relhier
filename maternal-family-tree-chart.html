@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbre maternel — version arbre (7 générations)</title>
+<style>
+  :root{--bg:#fbf8f1;--ink:#1f1a12;--soft:#40382e;--muted:#6b6053;--line:#d8cdb6;--accent:#7a4f22}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+        font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;padding:26px 24px 50px}
+  h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:1.9rem;margin:0 0 4px;font-weight:600}
+  .kicker{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+  .lead{font-size:.98rem;color:var(--soft);max-width:900px;margin:0}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 10px}
+  button{font:inherit;font-size:.86rem;padding:7px 13px;border:1px solid var(--line);background:#fff;border-radius:7px;cursor:pointer}
+  button:hover{background:#f4e9d5}
+  .hint{font-size:.82rem;color:var(--muted)}
+  .frame{overflow:auto;border:1px solid var(--line);border-radius:12px;background:#fdfaf2;padding:14px}
+  #holder{transform-origin:top left}
+  .legend{font-size:.82rem;color:var(--muted);margin-top:14px;line-height:1.6}
+  .legend b{color:var(--soft)}
+  a.back{color:var(--accent);font-size:.86rem}
+  @media print{ @page{size:A3 landscape;margin:8mm} body{padding:0;background:#fff} .bar,.hint{display:none} .frame{border:0;overflow:visible} }
+</style>
+</head>
+<body>
+<p class="kicker">Famille maternelle · version arbre</p>
+<h1>Arbre des sept générations</h1>
+<p class="lead">Même contenu que la version lisible, présenté en arbre : d'Anne-Victoria et Marie-Laure (à gauche) jusqu'aux générations nées au XVIIIe siècle (à droite). Les noms sans date précise viennent de l'arbre généalogique en ligne « L'Arbre des Familles Juives d'Algérie » (Geneanet) et restent à recouper avec les actes.</p>
+<div class="bar">
+  <button onclick="zoom(-1)">Réduire</button>
+  <button onclick="zoom(1)">Agrandir</button>
+  <button onclick="fit()">Ajuster à la largeur</button>
+  <span class="hint">La version détaillée et les photos sont dans la page « version lisible ».</span>
+</div>
+<div class="frame"><div id="holder"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2478 1586" width="2478" height="1586" id="chart">
+<style>
+  .box{fill:#fffdf7;stroke:#c9b894;stroke-width:1.4}
+  .sep{stroke:#d8cdb6;stroke-width:1;stroke-dasharray:4 4}
+  .edge{fill:none;stroke:#b9a88b;stroke-width:2.2}
+  .dot{fill:#b9a88b}
+  .nm{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:14.5px;font-weight:600;fill:#1f1a12}
+  .dt{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:11.5px;fill:#4a4136}
+  .sc{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:9px;fill:#8b7d69;letter-spacing:.02em}
+  .glab{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:11px;fill:#7a4f22;letter-spacing:.14em;font-weight:600}
+</style>
+<text x="64" y="124" class="glab">GÉNÉRATION 1</text>
+<text x="410" y="124" class="glab">GÉNÉRATION 2</text>
+<text x="756" y="124" class="glab">GÉNÉRATION 3</text>
+<text x="1102" y="124" class="glab">GÉNÉRATION 4</text>
+<text x="1448" y="124" class="glab">GÉNÉRATION 5</text>
+<text x="1794" y="124" class="glab">GÉNÉRATION 6</text>
+<text x="2140" y="124" class="glab">GÉNÉRATION 7</text>
+<path d="M 362 655.875 H 376 V 655.875 H 410" class="edge"/>
+<circle cx="362" cy="655.875" r="3.2" class="dot"/>
+<circle cx="410" cy="655.875" r="3.2" class="dot"/>
+<path d="M 708 655.875 H 722 V 414.0 H 756" class="edge"/>
+<circle cx="708" cy="655.875" r="3.2" class="dot"/>
+<circle cx="756" cy="414.0" r="3.2" class="dot"/>
+<path d="M 708 655.875 H 722 V 897.75 H 756" class="edge"/>
+<circle cx="708" cy="655.875" r="3.2" class="dot"/>
+<circle cx="756" cy="897.75" r="3.2" class="dot"/>
+<path d="M 1054 414.0 H 1068 V 285.0 H 1102" class="edge"/>
+<circle cx="1054" cy="414.0" r="3.2" class="dot"/>
+<circle cx="1102" cy="285.0" r="3.2" class="dot"/>
+<path d="M 1054 414.0 H 1068 V 543.0 H 1102" class="edge"/>
+<circle cx="1054" cy="414.0" r="3.2" class="dot"/>
+<circle cx="1102" cy="543.0" r="3.2" class="dot"/>
+<path d="M 1054 897.75 H 1068 V 715.0 H 1102" class="edge"/>
+<circle cx="1054" cy="897.75" r="3.2" class="dot"/>
+<circle cx="1102" cy="715.0" r="3.2" class="dot"/>
+<path d="M 1054 897.75 H 1068 V 1080.5 H 1102" class="edge"/>
+<circle cx="1054" cy="897.75" r="3.2" class="dot"/>
+<circle cx="1102" cy="1080.5" r="3.2" class="dot"/>
+<path d="M 1400 285.0 H 1414 V 199.0 H 1448" class="edge"/>
+<circle cx="1400" cy="285.0" r="3.2" class="dot"/>
+<circle cx="1448" cy="199.0" r="3.2" class="dot"/>
+<path d="M 1400 285.0 H 1414 V 371.0 H 1448" class="edge"/>
+<circle cx="1400" cy="285.0" r="3.2" class="dot"/>
+<circle cx="1448" cy="371.0" r="3.2" class="dot"/>
+<path d="M 1746 199.0 H 1760 V 199.0 H 1794" class="edge"/>
+<circle cx="1746" cy="199.0" r="3.2" class="dot"/>
+<circle cx="1794" cy="199.0" r="3.2" class="dot"/>
+<path d="M 1400 1080.5 H 1414 V 887.0 H 1448" class="edge"/>
+<circle cx="1400" cy="1080.5" r="3.2" class="dot"/>
+<circle cx="1448" cy="887.0" r="3.2" class="dot"/>
+<path d="M 1400 1080.5 H 1414 V 1274.0 H 1448" class="edge"/>
+<circle cx="1400" cy="1080.5" r="3.2" class="dot"/>
+<circle cx="1448" cy="1274.0" r="3.2" class="dot"/>
+<path d="M 1746 887.0 H 2106 V 887.0 H 2140" class="edge"/>
+<circle cx="1746" cy="887.0" r="3.2" class="dot"/>
+<circle cx="2140" cy="887.0" r="3.2" class="dot"/>
+<path d="M 1746 1274.0 H 1760 V 1145.0 H 1794" class="edge"/>
+<circle cx="1746" cy="1274.0" r="3.2" class="dot"/>
+<circle cx="1794" cy="1145.0" r="3.2" class="dot"/>
+<path d="M 1746 1274.0 H 1760 V 1403.0 H 1794" class="edge"/>
+<circle cx="1746" cy="1274.0" r="3.2" class="dot"/>
+<circle cx="1794" cy="1403.0" r="3.2" class="dot"/>
+<path d="M 2092 1145.0 H 2106 V 1059.0 H 2140" class="edge"/>
+<circle cx="2092" cy="1145.0" r="3.2" class="dot"/>
+<circle cx="2140" cy="1059.0" r="3.2" class="dot"/>
+<path d="M 2092 1145.0 H 2106 V 1231.0 H 2140" class="edge"/>
+<circle cx="2092" cy="1145.0" r="3.2" class="dot"/>
+<circle cx="2140" cy="1231.0" r="3.2" class="dot"/>
+<g class="node"><rect x="64" y="606.875" width="298" height="98" rx="9" class="box"/>
+<line x1="213.0" y1="614.875" x2="213.0" y2="696.875" class="sep"/>
+<text x="76.0" y="630.875" class="nm">Anne-Victoria</text>
+<text x="76.0" y="647.875" class="nm">Ung, née Traylor</text>
+<text x="76.0" y="664.875" class="dt">12.11.1990</text>
+<text x="76.0" y="694.875" class="sc">famille</text>
+<text x="225.0" y="630.875" class="nm">Marie-Laure</text>
+<text x="225.0" y="647.875" class="nm">Bremont</text>
+<text x="225.0" y="664.875" class="dt">28.03.1969</text>
+<text x="225.0" y="694.875" class="sc">famille</text>
+</g>
+<g class="node"><rect x="410" y="606.875" width="298" height="98" rx="9" class="box"/>
+<line x1="559.0" y1="614.875" x2="559.0" y2="696.875" class="sep"/>
+<text x="422.0" y="630.875" class="nm">Anne-Marie</text>
+<text x="422.0" y="647.875" class="nm">Yolande Relhier</text>
+<text x="422.0" y="664.875" class="dt">Noucka · 31.10.1937</text>
+<text x="422.0" y="694.875" class="sc">famille</text>
+<text x="571.0" y="630.875" class="nm">Jean-Claude</text>
+<text x="571.0" y="647.875" class="nm">Bremont</text>
+<text x="571.0" y="664.875" class="dt">1927 – 1998</text>
+<text x="571.0" y="694.875" class="sc">INSEE</text>
+</g>
+<g class="node"><rect x="756" y="365.0" width="298" height="98" rx="9" class="box"/>
+<line x1="905.0" y1="373.0" x2="905.0" y2="455.0" class="sep"/>
+<text x="768.0" y="389.0" class="nm">Lucienne</text>
+<text x="768.0" y="406.0" class="nm">(Védastine)</text>
+<text x="768.0" y="423.0" class="dt">1900 – 1978</text>
+<text x="768.0" y="453.0" class="sc">INSEE</text>
+<text x="917.0" y="389.0" class="nm">Jean René</text>
+<text x="917.0" y="406.0" class="nm">Relhier</text>
+<text x="917.0" y="423.0" class="dt">1904 – 1974</text>
+<text x="917.0" y="453.0" class="sc">acte</text>
+</g>
+<g class="node"><rect x="1102" y="494" width="298" height="98" rx="9" class="box"/>
+<line x1="1251.0" y1="502" x2="1251.0" y2="584" class="sep"/>
+<text x="1114.0" y="518" class="nm">Louise E. Gilles</text>
+<text x="1114.0" y="535" class="dt">v. 1866 – ?</text>
+<text x="1114.0" y="582" class="sc">acte</text>
+<text x="1263.0" y="518" class="nm">Maximilien A.</text>
+<text x="1263.0" y="535" class="nm">Boutin</text>
+<text x="1263.0" y="552" class="dt">v. 1865 – ?</text>
+<text x="1263.0" y="582" class="sc">acte</text>
+</g>
+<g class="node"><rect x="756" y="848.75" width="298" height="98" rx="9" class="box"/>
+<line x1="905.0" y1="856.75" x2="905.0" y2="938.75" class="sep"/>
+<text x="768.0" y="872.75" class="nm">Suzanne E. E.</text>
+<text x="768.0" y="889.75" class="nm">Brémont</text>
+<text x="768.0" y="906.75" class="dt">1897 – 1981</text>
+<text x="768.0" y="936.75" class="sc">acte</text>
+<text x="917.0" y="872.75" class="nm">Albert A.</text>
+<text x="917.0" y="889.75" class="nm">Sarfati</text>
+<text x="917.0" y="906.75" class="dt">1886 – 1967</text>
+<text x="917.0" y="936.75" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="1102" y="236.0" width="298" height="98" rx="9" class="box"/>
+<line x1="1251.0" y1="244.0" x2="1251.0" y2="326.0" class="sep"/>
+<text x="1114.0" y="260.0" class="nm">Maria Fourche</text>
+<text x="1114.0" y="277.0" class="dt">1884 – ?</text>
+<text x="1114.0" y="324.0" class="sc">acte</text>
+<text x="1263.0" y="260.0" class="nm">Jean-Baptiste</text>
+<text x="1263.0" y="277.0" class="nm">Relhier</text>
+<text x="1263.0" y="294.0" class="dt">1878 – ?</text>
+<text x="1263.0" y="324.0" class="sc">acte</text>
+</g>
+<g class="node"><rect x="1448" y="150.0" width="298" height="98" rx="9" class="box"/>
+<line x1="1597.0" y1="158.0" x2="1597.0" y2="240.0" class="sep"/>
+<text x="1460.0" y="174.0" class="nm">Marie Roche</text>
+<text x="1460.0" y="191.0" class="dt">m. 1874</text>
+<text x="1460.0" y="238.0" class="sc">acte</text>
+<text x="1609.0" y="174.0" class="nm">Jean Relhier</text>
+<text x="1609.0" y="191.0" class="dt">17.12.1844 – ?</text>
+<text x="1609.0" y="238.0" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="1794" y="150" width="298" height="98" rx="9" class="box"/>
+<line x1="1943.0" y1="158" x2="1943.0" y2="240" class="sep"/>
+<text x="1806.0" y="174" class="nm">Toinette</text>
+<text x="1806.0" y="191" class="nm">Gauteyrie</text>
+<text x="1806.0" y="208" class="dt">m. 1844</text>
+<text x="1806.0" y="238" class="sc">Geneanet</text>
+<text x="1955.0" y="174" class="nm">Antoine Relhier</text>
+<text x="1955.0" y="191" class="dt">13.02.1817 – ?</text>
+<text x="1955.0" y="238" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="1448" y="322" width="298" height="98" rx="9" class="box"/>
+<line x1="1597.0" y1="330" x2="1597.0" y2="412" class="sep"/>
+<text x="1460.0" y="346" class="nm">Marie Gimazane</text>
+<text x="1460.0" y="363" class="dt">viv. 1902</text>
+<text x="1460.0" y="410" class="sc">acte</text>
+<text x="1609.0" y="346" class="nm">Jean Fourche</text>
+<text x="1609.0" y="363" class="dt">† 1893</text>
+<text x="1609.0" y="410" class="sc">acte</text>
+</g>
+<g class="node"><rect x="1102" y="666" width="298" height="98" rx="9" class="box"/>
+<line x1="1251.0" y1="674" x2="1251.0" y2="756" class="sep"/>
+<text x="1114.0" y="690" class="nm">Edmond E.</text>
+<text x="1114.0" y="707" class="nm">Brémont</text>
+<text x="1114.0" y="724" class="dt">† avant 1981</text>
+<text x="1114.0" y="754" class="sc">acte</text>
+<text x="1263.0" y="690" class="nm">Eugénie E.</text>
+<text x="1263.0" y="707" class="nm">Pousset</text>
+<text x="1263.0" y="724" class="dt">† avant 1981</text>
+<text x="1263.0" y="754" class="sc">acte</text>
+</g>
+<g class="node"><rect x="1102" y="1031.5" width="298" height="98" rx="9" class="box"/>
+<line x1="1251.0" y1="1039.5" x2="1251.0" y2="1121.5" class="sep"/>
+<text x="1114.0" y="1055.5" class="nm">Samuel Sarfati</text>
+<text x="1114.0" y="1072.5" class="dt">1853 – ?</text>
+<text x="1114.0" y="1119.5" class="sc">Geneanet</text>
+<text x="1263.0" y="1055.5" class="nm">Diamanti C.</text>
+<text x="1263.0" y="1072.5" class="nm">Aouizerat</text>
+<text x="1263.0" y="1089.5" class="dt">1864 – 1949</text>
+<text x="1263.0" y="1119.5" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="1448" y="838.0" width="298" height="98" rx="9" class="box"/>
+<line x1="1597.0" y1="846.0" x2="1597.0" y2="928.0" class="sep"/>
+<text x="1460.0" y="862.0" class="nm">Abraham Sarfati</text>
+<text x="1460.0" y="879.0" class="dt">v. 1801 – 1868</text>
+<text x="1460.0" y="926.0" class="sc">Geneanet</text>
+<text x="1609.0" y="862.0" class="nm">Sultana Oualid</text>
+<text x="1609.0" y="879.0" class="dt">v. 1820 – 1886</text>
+<text x="1609.0" y="926.0" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="1448" y="1225.0" width="298" height="98" rx="9" class="box"/>
+<line x1="1597.0" y1="1233.0" x2="1597.0" y2="1315.0" class="sep"/>
+<text x="1460.0" y="1249.0" class="nm">Moshe Aouizerate</text>
+<text x="1460.0" y="1266.0" class="dt">v. 1825 – 1879</text>
+<text x="1460.0" y="1313.0" class="sc">Geneanet</text>
+<text x="1609.0" y="1249.0" class="nm">Aziza Cohen-</text>
+<text x="1609.0" y="1266.0" class="nm">Niamia</text>
+<text x="1609.0" y="1283.0" class="dt">1831 – 1910</text>
+<text x="1609.0" y="1313.0" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="1794" y="1096.0" width="298" height="98" rx="9" class="box"/>
+<line x1="1943.0" y1="1104.0" x2="1943.0" y2="1186.0" class="sep"/>
+<text x="1806.0" y="1120.0" class="nm">Michael</text>
+<text x="1806.0" y="1137.0" class="nm">Aouizerate</text>
+<text x="1806.0" y="1154.0" class="dt">v. 1797 – 1867</text>
+<text x="1806.0" y="1184.0" class="sc">Geneanet</text>
+<text x="1955.0" y="1120.0" class="nm">Djermouma Sabbah</text>
+<text x="1955.0" y="1137.0" class="dt">v. 1795 – 1872</text>
+<text x="1955.0" y="1184.0" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="1794" y="1354" width="298" height="98" rx="9" class="box"/>
+<line x1="1943.0" y1="1362" x2="1943.0" y2="1444" class="sep"/>
+<text x="1806.0" y="1378" class="nm">David Cohen-</text>
+<text x="1806.0" y="1395" class="nm">Niamiah</text>
+<text x="1806.0" y="1412" class="dt">v. 1813 – 1872</text>
+<text x="1806.0" y="1442" class="sc">Geneanet</text>
+<text x="1955.0" y="1378" class="nm">Yamina Cohen-</text>
+<text x="1955.0" y="1395" class="nm">Neamia</text>
+<text x="1955.0" y="1412" class="dt">v. 1816 – 1867</text>
+<text x="1955.0" y="1442" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="2140" y="1010" width="298" height="98" rx="9" class="box"/>
+<line x1="2289.0" y1="1018" x2="2289.0" y2="1100" class="sep"/>
+<text x="2152.0" y="1034" class="nm">Benjamin</text>
+<text x="2152.0" y="1051" class="nm">Aouizerate</text>
+<text x="2152.0" y="1068" class="dt">XVIIIe siècle</text>
+<text x="2152.0" y="1098" class="sc">Geneanet</text>
+<text x="2301.0" y="1034" class="nm">Rachel Doukhan</text>
+<text x="2301.0" y="1051" class="dt">XVIIIe siècle</text>
+<text x="2301.0" y="1098" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="2140" y="1182" width="298" height="98" rx="9" class="box"/>
+<line x1="2289.0" y1="1190" x2="2289.0" y2="1272" class="sep"/>
+<text x="2152.0" y="1206" class="nm">Joseph Sabbah</text>
+<text x="2152.0" y="1223" class="dt">XVIIIe siècle</text>
+<text x="2152.0" y="1270" class="sc">Geneanet</text>
+<text x="2301.0" y="1206" class="nm">Djorha Bchitou</text>
+<text x="2301.0" y="1223" class="dt">XVIIIe siècle</text>
+<text x="2301.0" y="1270" class="sc">Geneanet</text>
+</g>
+<g class="node"><rect x="2140" y="838" width="298" height="98" rx="9" class="box"/>
+<line x1="2289.0" y1="846" x2="2289.0" y2="928" class="sep"/>
+<text x="2152.0" y="862" class="nm">Eliaou Oualid</text>
+<text x="2152.0" y="879" class="dt">XVIIIe siècle</text>
+<text x="2152.0" y="926" class="sc">Geneanet</text>
+<text x="2301.0" y="862" class="nm">Yamna Cohen</text>
+<text x="2301.0" y="879" class="dt">XVIIIe siècle</text>
+<text x="2301.0" y="926" class="sc">Geneanet</text>
+</g>
+</svg></div></div>
+<div class="legend">
+  <b>Lecture.</b> Chaque encadré réunit deux personnes d'un même couple ; le trait qui part de la droite d'un encadré vers la gauche d'un autre marque la filiation (parents → enfant). La mention en bas de chaque personne indique la source : <b>acte</b> (acte d'état civil lu sur la numérisation), <b>INSEE</b> (fichier des décès), <b>Geneanet</b> (arbre généalogique en ligne), <b>famille</b> (récit familial). <br>
+  <b>Mariage.</b> Jean-Baptiste Relhier et Marie Fourche, Donzenac, 23 janvier 1902 (acte n° 3) ; lui né le 14 avril 1878, tisserand, fils de Jean Relhier et de Marie Roche ; elle née le 12 octobre 1884 à Chanteix, fille de Jean Fourche et de Marie Gimazane. <br>
+  <b>Boutin–Gilles.</b> Maximilien Arthur Boutin, tourneur (v. 1865), et Louise Eugénie Gilles, ménagère (v. 1866), mariés le 20 juillet 1891, parents de Lucienne, à Nojeon-en-Vexin (Eure) ; acte de naissance de 1900. <br>
+  <b>Frère de Jean-Baptiste Relhier.</b> Antoine Relhier, marié à Marie, sans enfants ; Marie était la marraine de Noucka (récit de Noucka, 22 décembre 2026). <br>
+  <b>Autre enfant de Jean-Claude.</b> Xavier Bremont, demi-frère de Marie-Laure (autre mère) ; il figure sur la photo de la maternité en 1969. <br>
+  <b>Frère cadet de Noucka.</b> Hubert Relhier, né le 6 mars 1944 (récit de Noucka). <br>
+  <b>Générations 6 et 7.</b> Benjamin Aouizerate et Rachel Doukhan sont les parents de Michael Aouizerate ; Joseph Sabbah et Djorha Bchitou ceux de Djermouma Sabbah ; Eliaou Oualid et Yamna Cohen ceux de Sultana Oualid. L'arbre en ligne ne donne ni dates ni parents au-delà. <br>
+  <a class="back" href="maternal-family-tree.html">Ouvrir la version lisible</a> · <a class="back" href="../../../../Family%20Index.md">Index de la famille</a>
+</div>
+<script>
+  var s = 0.5;
+  var holder = document.getElementById('holder');
+  var svg = holder.firstElementChild;
+  var baseW = svg.viewBox.baseVal.width, baseH = svg.viewBox.baseVal.height;
+  function apply(){ holder.style.transform = 'scale(' + s + ')'; holder.style.width = (baseW * s) + 'px'; holder.style.height = (baseH * s) + 'px'; }
+  function zoom(d){ s = Math.min(1.6, Math.max(0.3, s + d * 0.12)); apply(); }
+  function fit(){ var f = document.querySelector('.frame').clientWidth - 30; s = Math.min(1.6, f / baseW); apply(); }
+  fit();
+</script>
+</body>
+</html>

@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Famille maternelle — Anne-Victoria Ung, née Traylor, et Marie-Laure Bremont</title>
+<style>
+  :root{
+    --bg:#fbf8f1; --card:#ffffff; --ink:#1f1a12; --soft:#40382e; --muted:#6b6053;
+    --line:#d8cdb6; --accent:#7a4f22; --accent-soft:#f4e9d5;
+  }
+  *{box-sizing:border-box}
+  html{font-size:19px}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+       line-height:1.5;padding:34px 30px 70px}
+  h1,.grel,.person h3,.gallery h2,.todo h2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+  .wrap{max-width:1180px;margin:0 auto}
+  .kicker{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.78rem;
+          letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+  h1{font-size:2.1rem;line-height:1.15;margin:0 0 10px;font-weight:600}
+  .lead{font-size:1.02rem;color:var(--soft);max-width:840px;margin:0}
+  .rule{height:1px;background:var(--line);margin:26px 0 0}
+
+  h2.sec{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.86rem;
+         letter-spacing:.06em;color:var(--muted);font-weight:600;margin:0 0 10px}
+  .howto{background:var(--accent-soft);border:1px solid var(--line);border-radius:10px;
+         padding:16px 20px;margin:24px 0 0}
+  .howto p{margin:0 0 6px;font-size:.97rem}
+  .howto ul{margin:6px 0 0;padding-left:20px;font-size:.95rem;color:var(--soft)}
+  .howto li{margin:4px 0}
+
+  section.gen{margin:40px 0 0;border-top:1px solid var(--line);padding-top:22px}
+  .ghead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 16px}
+  .gnum{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.76rem;
+        letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--accent);
+        padding:4px 10px;border-radius:5px;white-space:nowrap}
+  .grel{font-size:1.34rem;font-weight:600;margin:0}
+
+  .row{display:flex;flex-wrap:wrap;gap:24px}
+  .pair{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;flex:1 1 100%;
+        background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:18px}
+  .person{flex:1 1 300px;min-width:250px;background:var(--card);
+          border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+  .pair .person{border:0;background:transparent;padding:4px 4px;flex:1 1 240px}
+  .person h3{font-size:1.24rem;line-height:1.2;margin:0 0 6px;font-weight:600}
+  .person h3 .dit{font-weight:400;color:var(--soft)}
+  .dates{font-size:1.04rem;margin:0 0 4px}
+  .place{font-size:.97rem;color:var(--soft);margin:0 0 6px}
+  .note{font-size:.94rem;color:var(--soft);margin:6px 0 0}
+  .src{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.8rem;
+       color:var(--muted);margin:10px 0 0;padding-top:8px;border-top:1px dotted var(--line)}
+  .union{align-self:center;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+         font-size:.82rem;color:var(--muted);text-align:center;padding:6px 4px;min-width:104px}
+  .union b{display:block;font-size:1.02rem;color:var(--accent);font-weight:400;margin-bottom:2px}
+
+  figure.photo{flex:1 1 240px;max-width:300px;margin:0}
+  figure.photo img{width:100%;display:block;border:7px solid #fff;border-radius:2px;
+             box-shadow:0 2px 8px rgba(0,0,0,.18);transform:rotate(-.8deg)}
+  figure.photo figcaption{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.86rem;
+                    color:var(--muted);margin-top:8px;line-height:1.4}
+
+  .gallery{margin-top:48px;border-top:1px solid var(--line);padding-top:24px}
+  .gallery h2{font-size:1.5rem;margin:0 0 6px;font-weight:600}
+  .gallery .sub{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.86rem;
+                color:var(--muted);margin:0 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px 24px}
+  .grid figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+  .grid img{width:100%;display:block;border:6px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.16)}
+  .grid figcaption{font-size:.94rem;color:var(--soft);margin-top:10px;line-height:1.4}
+  .grid figcaption b{color:var(--ink);font-weight:600}
+  .grid figcaption .d{display:block;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+                      font-size:.8rem;color:var(--muted);margin-top:4px}
+
+  .todo{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+        border-radius:8px;padding:16px 20px;margin-top:42px}
+  .todo h2{font-size:1.3rem;margin:0 0 8px;font-weight:600}
+  .todo ul{margin:0;padding-left:20px;font-size:.97rem;color:var(--soft)}
+  .todo li{margin:6px 0}
+
+  footer{margin-top:36px;border-top:1px solid var(--line);padding-top:16px;
+         font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.82rem;
+         color:var(--muted);line-height:1.6}
+  footer b{color:var(--soft)}
+
+  /* --- navigation et récits (ajouté le 22 décembre 2026) --- */
+  nav.toc{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;gap:6px 8px;
+          align-items:center;
+          background:#fbf8f1;border-bottom:1px solid var(--line);
+          box-shadow:0 2px 6px rgba(31,26,18,.06);
+          padding:9px 2px;margin:0 0 16px;
+          font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.74rem}
+  nav.toc::-webkit-scrollbar{display:none}
+  nav.toc span.t{color:var(--muted);letter-spacing:.08em;text-transform:uppercase;align-self:center;margin-right:4px;white-space:nowrap}
+  nav.toc a{color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;
+            padding:4px 10px;background:#fff;white-space:nowrap}
+  nav.toc a:hover,nav.toc a:focus{background:var(--accent-soft)}
+  @media (max-width:700px){
+    nav.toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:8px 2px}
+    nav.toc span.t{display:none}
+    nav.toc a{flex:0 0 auto;padding:9px 14px;font-size:.82rem}
+    .up{padding:8px 12px;font-size:.8rem}
+  }
+  section{scroll-margin-top:calc(var(--navh,54px) + 14px)}
+  .chain{font-size:.92rem;color:var(--muted);margin:-6px 0 16px;line-height:1.45}
+  .chain b{color:var(--soft);font-weight:600}
+  .up{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.78rem;
+      color:var(--accent);text-decoration:none;margin-left:auto;border:1px solid var(--line);
+      border-radius:999px;padding:3px 10px;background:#fff}
+  .stories{margin-top:48px;border-top:1px solid var(--line);padding-top:24px}
+  .stories h2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:1.5rem;margin:0 0 6px;font-weight:600}
+  .stories .sub{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.86rem;color:var(--muted);margin:0 0 20px}
+  .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .story{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+  .story h3{font-size:1.06rem;margin:0 0 6px;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+  .story p{margin:0 0 6px;font-size:.95rem;color:var(--soft)}
+  .story .who{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:.78rem;color:var(--muted);margin-top:8px;padding-top:6px;border-top:1px dotted var(--line)}
+  .story a{color:var(--accent)}
+  #toTop{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--accent);color:#fff;
+         text-decoration:none;border-radius:999px;padding:9px 14px;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+         font-size:.8rem;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+
+  @media print{
+    @page{size:A3 landscape;margin:10mm}
+    html{font-size:13px}
+    body{padding:0;background:#fff}
+    section.gen{break-inside:avoid}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    nav.toc,#toTop{display:none}
+    figure.photo{max-width:420px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+<nav class="toc" aria-label="Sommaire de la page">
+  <span class="t">Sommaire</span>
+  <a href="#gen1" title="Anne-Victoria et sa mère">Gén. 1</a>
+  <a href="#gen2" title="Noucka et Jean-Claude, parents de Marie-Laure">Gén. 2</a>
+  <a href="#gen3" title="Grands-parents de Marie-Laure">Gén. 3</a>
+  <a href="#gen4" title="Arrière-grands-parents de Marie-Laure">Gén. 4</a>
+  <a href="#gen5" title="Arrière-arrière-grands-parents">Gén. 5</a>
+  <a href="#gen6" title="Génération 6">Gén. 6</a>
+  <a href="#gen7" title="Générations du XVIIIe siècle">Gén. 7</a>
+  <a href="#recits">Récits et lieux</a>
+  <a href="#photos">Photos</a>
+  <a href="#todo">À compléter</a>
+  <span class="t" style="margin-left:auto;text-transform:none;letter-spacing:0">Gén. = génération</span>
+</nav>
+
+<header>
+  <p class="kicker">Famille maternelle</p>
+  <h1>Anne-Victoria Ung (née Traylor) · Marie-Laure Bremont</h1>
+  <p class="lead">Arbre de famille côté maternel, arrêté au 22 décembre 2026. Établi à partir des enregistrements du 21 décembre 2026 avec Noucka, de la feuille manuscrite d'AV, et des archives publiques consultées le 22 décembre 2026. Le détail des sources est dans la note « Maternal family tree ». Une seconde présentation, en arbre avec traits de filiation, se trouve dans <a href="maternal-family-tree-chart.html">la version arbre</a>.</p>
+  <div class="rule"></div>
+</header>
+
+<div class="howto">
+  <h2 class="sec">COMMENT LIRE CETTE PAGE</h2>
+  <p>Les générations descendent depuis Anne-Victoria et sa mère vers les générations plus anciennes, comme sur la feuille manuscrite.</p>
+  <ul>
+    <li>Les deux personnes d'un couple sont présentées côte à côte, avec la mention du mariage entre elles.</li>
+    <li>Sous chaque personne, la ligne <b>Source</b> dit d'où vient l'information : acte d'état civil lu sur la numérisation, fichier des décès (INSEE), arbre généalogique en ligne, ou récit de la famille.</li>
+    <li>Les dates marquées « vers » ou « probablement » sont des estimations, pas des dates d'acte.</li>
+    <li>Le bandeau en haut de page permet d'aller directement à une génération, aux récits, aux photos ou à la liste des points à compléter. Sous chaque titre de génération, une ligne « chemin depuis AV » rappelle par quels parents on arrive aux personnes présentées.</li>
+    <li>Les histoires, les lieux et les surnoms sont rassemblés dans la section <a href="#recits">Récits, lieux et souvenirs</a>, avec un renvoi vers la génération concernée.</li>
+  </ul>
+</div>
+
+<section class="gen" id="gen1">
+  <div class="ghead"><span class="gnum">Génération 1</span><h2 class="grel">Anne-Victoria, sa mère et son père</h2></div> <a class="up" href="#top">↑ sommaire</a>
+  <p class="chain">Point de départ : <b>Anne-Victoria (AV)</b>, fille de <b>Marie-Laure</b> et de <b>Niel Brown Traylor III</b>. Toute la page descend à partir d'eux.</p>
+  <div class="row">
+    <div class="pair">
+      <div class="person">
+        <h3>Anne-Victoria Emilie Ung, née Traylor</h3>
+        <p class="dates">Née le 12 novembre 1990, Saint-Germain-en-Laye (Yvelines)</p>
+        <p class="note">Dite AV. Fille de Marie-Laure Bremont et de Niel Brown Traylor III.</p>
+        <p class="src">Nom, date et lieu de naissance donnés par AV, le 22 décembre 2026.</p>
+      </div>
+      <div class="union"><b>fille de</b></div>
+      <div class="person">
+        <h3>Marie-Laure Claudie Alberte Bremont</h3>
+        <p class="dates">Née le 28 mars 1969, Paris (17<sup>e</sup>)</p>
+        <p class="note">Dite ML. Fille de Noucka et de Jean-Claude. Mariée en décembre 1989 à Baton Rouge (Louisiane) avec Niel Brown Traylor III ; ils ont divorcé (année non notée).</p>
+        <p class="src">Nom complet et date de naissance donnés par AV, le 22 décembre 2026 ; mariage et divorce : récit d'AV, 22 décembre 2026.</p>
+      </div>
+      <div class="union"><b>mariés en décembre 1989</b>à Baton Rouge (Louisiane)</div>
+      <div class="person">
+        <h3>Niel Brown Traylor III</h3>
+        <p class="dates">Américain, de Louisiane</p>
+        <p class="note">Père d'AV. Divorcé de Marie-Laure.</p>
+        <p class="src">Récit : AV, 22 décembre 2026.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gen" id="gen2">
+  <div class="ghead"><span class="gnum">Génération 2</span><h2 class="grel">Les parents de Marie-Laure : Noucka et Jean-Claude</h2></div> <a class="up" href="#top">↑ sommaire</a>
+  <p class="chain"><b>Chemin depuis AV :</b> AV → Marie-Laure → <b>Noucka et Jean-Claude</b> (cette génération), ses parents.</p>
+  <div class="row">
+    <div class="pair">
+      <div class="person">
+        <h3>Anne-Marie Yolande Relhier <span class="dit">« Noucka »</span></h3>
+        <p class="dates">Née le 31 octobre 1937, Paris (19<sup>e</sup>)</p>
+        <p class="place">Boulogne-Billancourt</p>
+        <p class="note">Un frère cadet : <b>Hubert Relhier</b>, né le 6 mars 1944. Sa marraine : <b>Marie</b>, femme d'Antoine Relhier.</p>
+        <p class="src">Source : AV, 22 décembre 2026, et feuille manuscrite. Le nom s'écrit Relhier, comme sur l'acte de décès de son père.</p>
+      </div>
+      <div class="union"><b>mariés</b>environ dix ans<br>La Varenne-Saint-Hilaire<br>(quand Marie-Laure était petite)</div>
+      <div class="person">
+        <h3>Jean-Claude Bremont <span class="dit">né Sarfati</span></h3>
+        <p class="dates">Né le 26 juillet 1927, Paris (16<sup>e</sup>)<br>Décédé le 10 novembre 1998, Olivet (Loiret)</p>
+        <p class="note">Mort dans les années 1990, quand AV était petite ; Marie-Laure a assisté aux obsèques.</p>
+        <p class="note">Un fils d'une autre union : <b>Xavier Bremont</b>, demi-frère de Marie-Laure. Il est sur la photo de la maternité, en 1969, penché sur le berceau.</p>
+        <p class="note">Un frère cadet, dont le prénom n'est pas connu. Albert Sarfati (1921–1992), des Productions Internationales Albert Sarfati, est plus âgé que lui : ce n'est donc pas le frère.</p>
+        <p class="src">Source : fichier des décès (INSEE) ; identité confirmée par AV le 22 décembre 2026.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gen" id="gen3">
+  <div class="ghead"><span class="gnum">Génération 3</span><h2 class="grel">Les grands-parents de Marie-Laure</h2></div> <a class="up" href="#top">↑ sommaire</a>
+  <p class="chain"><b>Chemin depuis AV :</b> AV → Marie-Laure → Noucka → <b>Jean René Relhier</b>, son père ; et Jean-Claude → <b>Suzanne Brémont</b> et <b>Albert Sarfati</b>, ses parents. Cette génération réunit les grands-parents de Marie-Laure.</p>
+  <div class="row">
+    <div class="pair">
+      <figure class="photo">
+        <img src="attachments/relhier-boutin-lucienne-jean-rene-c1950.jpg" alt="Lucienne Boutin et Jean René Relhier">
+        <figcaption>Lucienne Boutin et Jean René Relhier, vers 1945–1955.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="attachments/relhier-jean-rene-acte-deces-1974-paris7e.jpg" alt="Acte de décès de Jean René Relhier, Paris 7e, 1974, acte n° 763">
+        <figcaption>Acte de décès de Jean René Relhier, Paris 7<sup>e</sup>, 22 juillet 1974, acte n° 763 (registre 7D 281, image 67) : « est décédé, 42 rue de Sèvres, Jean René Relhier, domicilié à Paris, 10 square Desaix, né à Donzenac (Corrèze) le 3 août 1904, retraité, fils de Jean-Baptiste Relhier et de Marie Fourche… époux de Lucienne Boutin ».</figcaption>
+      </figure>
+      <div class="person">
+        <h3>Védastine Lucienne Boutin</h3>
+        <p class="dates">18 juillet 1900, Nojeon-en-Vexin (Eure) — 30 décembre 1978, Voulangis (Seine-et-Marne)</p>
+        <p class="place">Normande</p>
+        <p class="note">Védastine est son premier prénom à l'état civil, mais elle se faisait appeler <b>Lucienne</b> ; c'est le prénom que la famille emploie.</p>
+        <p class="src">Sources : fichier des décès (INSEE) ; acte de naissance, Nojeon-en-Vexin, 1900, acte n° 5 ; récit de la famille.</p>
+      </div>
+      <div class="union"><b>mariés le 6 août 1930 à Paris</b></div>
+      <div class="person">
+        <h3>Jean René Relhier</h3>
+        <p class="dates">3 août 1904, Donzenac (Corrèze) — 22 juillet 1974, Paris (7<sup>e</sup>)</p>
+        <p class="place">Mort au 42 rue de Sèvres, à 69 ans. Acte n° 763. Garagiste à Paris (fichier des électeurs de Paris).</p>
+        <p class="note">Maison de campagne à <b>La Varenne, en Touraine</b>, achetée pendant la Seconde Guerre mondiale ; gardiens, Monsieur et Madame <b>Jaumin</b> (orthographe à vérifier), logés dans une dépendance qui ressemble à une vraie maison.</p>
+        <p class="src">Sources : acte de décès lu sur la numérisation (Paris, 7<sup>e</sup>, 1974) ; fichier des décès (INSEE).</p>
+      </div>
+    </div>
+
+    <div class="pair">
+      <figure class="photo">
+        <img src="attachments/bremont-suzanne-acte-deces-1981-paris5e.jpg" alt="Acte de décès de Suzanne Brémont, Paris 5e, 1981, acte n° 70">
+        <figcaption>Acte de décès de Suzanne Eugénie Eulalie Brémont, Paris 5<sup>e</sup>, 22 janvier 1981, acte n° 70 (registre 5D 320, image 13) : « est décédée, 59 rue Geoffroy-Saint-Hilaire, Suzanne Eugénie Eulalie Brémont, née à Neuilly-sur-Seine le 14 février 1897, retraitée, … fille de Edmond Eugène Brémont et de Eugénie Eulalie Pousset, décédés. Veuve de Albert Abraham Sarfati ».</figcaption>
+      </figure>
+      <div class="person">
+        <h3>Suzanne Eugénie Eulalie Brémont</h3>
+        <p class="dates">14 février 1897, Neuilly-sur-Seine — 22 janvier 1981, Paris (5<sup>e</sup>)</p>
+        <p class="place">Domiciliée à Châtou, 48 avenue Foch. Veuve d'Albert Sarfati.</p>
+        <p class="note">Ses parents, nommés sur son acte de décès : <b>Edmond Eugène Brémont</b> et <b>Eugénie Eulalie Pousset</b>. C'est la « famille Pousset-Brémont » dont parlait Marie-Laure.</p>
+        <p class="src">Sources : acte de décès n° 70, Paris, 5<sup>e</sup>, 1981 ; fichier des décès (INSEE).</p>
+      </div>
+      <div class="union"><b>mariés</b>le 6 décembre 1920<br>à Paris</div>
+      <div class="person">
+        <h3>Albert Abraham Sarfati</h3>
+        <p class="dates">3 août 1886, Sétif (Algérie) — 21 février 1967, Suresnes</p>
+        <p class="note">Peintre : paysages, vues de villes, natures mortes ; dessins exposés à la galerie Druet en janvier 1920. Un tableau de lui est conservé dans la famille. Lien à confirmer.</p>
+        <p class="src">Sources : arbre généalogique en ligne (Geneanet, « L'Arbre des Familles Juives d'Algérie ») ; catalogues de ventes et d'expositions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gen" id="gen4">
+  <div class="ghead"><span class="gnum">Génération 4</span><h2 class="grel">Les arrière-grands-parents de Marie-Laure</h2></div> <a class="up" href="#top">↑ sommaire</a>
+  <p class="chain"><b>Chemin depuis AV :</b> AV → Marie-Laure → Noucka → Jean René Relhier → <b>Jean-Baptiste Relhier</b> (cette génération), son père. Même logique pour <b>Lucienne Boutin</b> (mère de Noucka), et pour les parents de Suzanne Brémont et d'Albert Sarfati.</p>
+  <div class="row">
+    <div class="pair">
+      <figure class="photo">
+        <img src="attachments/relhier-fourche-noucka-brother-c1945.jpg" alt="Jean-Baptiste Relhier, Maria Fourche, Noucka et Hubert Relhier">
+        <figcaption>Jean-Baptiste Relhier et Maria Fourche avec Noucka et Hubert Relhier, vers 1946.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="attachments/relhier-jean-rene-acte-naissance-1904-donzenac.jpg" alt="Acte de naissance de Jean René Relhier, Donzenac, 1904">
+        <figcaption>Acte de naissance de Jean René Relhier, Donzenac, 1904, acte n° 90 : « fils de Relhier Jean Baptiste cultivateur âgé de vingt-six ans, et de Fourche Marie son épouse sans profession âgée de vingt ans ».</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="attachments/relhier-fourche-acte-mariage-1902-donzenac.jpg" alt="Acte de mariage de Jean-Baptiste Relhier et Marie Fourche, Donzenac, 1902">
+        <figcaption>Acte de mariage de Jean-Baptiste Relhier et Marie Fourche, Donzenac, 23 janvier 1902, acte n° 3 : « Relhier Jean Baptiste, tisserand, né à Donzenac le quatorze avril mil huit cent soixante-dix-huit, … fils majeur légitime de Jean Relhier tisserand et de Roche Marie son épouse » ; « Fourche Marie, domestique, née à Chanteix le douze octobre mil huit cent quatre-vingt-quatre, … de feu Fourche Jean décédé à Chanteix en mars mil huit cent quatre-vingt-treize et de Gimazane Marie ».</figcaption>
+      </figure>
+      <div class="person">
+        <h3>Maria Fourche</h3>
+        <p class="dates">Née le 12 octobre 1884 à Chanteix (Corrèze)</p>
+        <p class="place">Domestique en 1902 ; sans profession en 1904</p>
+        <p class="note">Fille de Jean Fourche, mort à Chanteix en mars 1893, et de Marie Gimazane, demeurant à Saint-Germain-les-Vergnes. « De souche asiatique » selon Noucka, qui disait qu'elle avait appris le français à l'âge adulte. « Trois cousins Fourche de la génération de Noucka. »</p>
+        <p class="src">Source : acte de mariage, Donzenac, 23 janvier 1902, acte n° 3 (Archives de la Corrèze) ; acte de naissance de son fils Jean René, 1904, acte n° 90.</p>
+      </div>
+      <div class="union"><b>mariés le 23 janvier 1902 à Donzenac</b></div>
+      <div class="person">
+        <h3>Jean-Baptiste Relhier</h3>
+        <p class="dates">Né le 14 avril 1878 à Donzenac</p>
+        <p class="place">Tisserand en 1902 ; cultivateur en 1904</p>
+        <p class="note">Fils de <b>Jean Relhier</b>, tisserand, et de <b>Marie Roche</b>. Un frère : <b>Antoine Relhier</b>, marié à <b>Marie</b>, sans enfants ; Marie était la marraine de Noucka.</p>
+        <p class="src">Source : acte de naissance, Donzenac, 14 avril 1878, acte n° 29 ; acte de mariage, Donzenac, 23 janvier 1902, acte n° 3 ; acte de naissance de son fils Jean René, 1904, acte n° 90 (Archives de la Corrèze) ; le frère, récit de Noucka.</p>
+      </div>
+    </div>
+
+    <figure class="photo">
+      <img src="attachments/relhier-jean-baptiste-naissance-1878.jpg" alt="Acte de naissance de Jean-Baptiste Relhier, Donzenac, 1878, acte n° 29">
+      <figcaption>Acte de naissance de Jean-Baptiste Relhier, Donzenac, 14 avril 1878, acte n° 29 (déclaré le 15 avril 1878 ; registre Naissances 1873–1882, cote 2E/72/19, image 267) : père Relhier Jean, tisserand, 34 ans ; mère Roche Marie, son épouse, 25 ans, sans profession ; mention marginale : « Marié le 23 janvier 1902 à Donzenac avec Marie Fourche ».</figcaption>
+    </figure>
+
+    <div class="pair">
+      <figure class="photo">
+        <img src="attachments/boutin-vedastine-acte-naissance-1900-nojeon.jpg" alt="Acte de naissance de Védastine Lucienne Boutin, Nojeon-en-Vexin, 1900">
+        <figcaption>Acte de naissance de Védastine Lucienne Boutin, Nojeon-en-Vexin, 1900, acte n° 5 : « fille de Boutin Maximilien Arthur âgé de trente quatre ans, tourneur, et de Gilles Louise Eugénie âgée de trente trois ans, ménagère, son épouse ».</figcaption>
+      </figure>
+      <div class="person">
+        <h3>Maximilien Arthur Boutin</h3>
+        <p class="dates">Né vers 1865–1866 (34 ans en 1900)</p>
+        <p class="place">Tourneur, Nojeon-en-Vexin (Eure)</p>
+        <p class="src">Source : acte de naissance de sa fille Védastine Lucienne, Nojeon-en-Vexin, 1900, acte n° 5 (Archives de l'Eure).</p>
+      </div>
+      <div class="union"><b>mariés le 20 juillet 1891</b></div>
+      <div class="person">
+        <h3>Louise Eugénie Gilles</h3>
+        <p class="dates">Née vers 1866–1867 (33 ans en 1900)</p>
+        <p class="place">Ménagère, Nojeon-en-Vexin (Eure)</p>
+        <p class="src">Source : acte de naissance de sa fille Védastine Lucienne, Nojeon-en-Vexin, 1900, acte n° 5 (Archives de l'Eure).</p>
+      </div>
+    </div>
+
+    <div class="pair">
+      <div class="person">
+        <h3>Edmond Eugène Brémont</h3>
+        <p class="dates">Mort avant 1981</p>
+        <p class="src">Source : nommé sur l'acte de décès de sa fille, 1981.</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Eugénie Eulalie Pousset</h3>
+        <p class="dates">Morte avant 1981</p>
+        <p class="src">Source : nommée sur l'acte de décès de sa fille, 1981.</p>
+      </div>
+    </div>
+
+    <div class="pair">
+      <div class="person">
+        <h3>Samuel Sarfati</h3>
+        <p class="dates">9 novembre 1853, Mostaganem (Algérie)</p>
+        <p class="src">Source : arbre généalogique en ligne.</p>
+      </div>
+      <div class="union"><b>mariés</b>le 2 septembre 1885<br>à Constantine</div>
+      <div class="person">
+        <h3>Diamanti « Clémentine » Aouizerat</h3>
+        <p class="dates">22 décembre 1864, Batna (Algérie) — 1949, Batna</p>
+        <p class="note">Enfants : Albert Abraham (1886), Marcel Moïse (1891–1892), Sultana Lucienne Yvonne (1893), Adrienne Lydia (1895), Robert Yvan (1898).</p>
+        <p class="src">Source : arbre généalogique en ligne.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gen" id="gen5">
+  <div class="ghead"><span class="gnum">Génération 5</span><h2 class="grel">Les arrière-arrière-grands-parents</h2></div> <a class="up" href="#top">↑ sommaire</a>
+  <p class="chain"><b>Chemin depuis AV :</b> … → Jean-Baptiste Relhier → <b>Jean Relhier et Marie Roche</b> ; … → Marie Fourche → <b>Jean Fourche et Marie Gimazane</b> (cette génération). Branche algérienne : … → Albert Sarfati → <b>Abraham Sarfati et Sultana Oualid</b> ; … → Diamanti Aouizerat → <b>Moshe Aouizerate et Aziza Cohen-Niamia</b>.</p>
+  <div class="row">
+    <div class="pair">
+      <figure class="photo">
+        <img src="attachments/relhier-roche-mariage-1874.jpg" alt="Acte de mariage de Jean Relhier et Marie Roche, Donzenac, 1874, acte n° 31">
+        <figcaption>Acte de mariage de Jean Relhier et Marie Roche, Donzenac, 22 novembre 1874, acte n° 31 : « Relhier Jean, tisserand, âgé de vingt-neuf ans, né le dix-sept décembre 1844… fils d'Antoine Relhier tisserand et de feue Toinette Gauthyrie » ; « Roche Marie, domestique, âgée de vingt-trois ans, née le cinq février 1852… fille de Baptiste Roche maçon et de feue Jeanne Bésanger ».</figcaption>
+      </figure>
+      <div class="person">
+        <h3>Jean Relhier</h3>
+        <p class="dates">Né le 17 décembre 1844 à Donzenac (Corrèze)</p>
+        <p class="place">Tisserand, Donzenac</p>
+        <p class="note">Fils d'<b>Antoine Relhier</b>, tisserand, et de feue <b>Toinette Gauteyrie</b> (acte de mariage de 1874).</p>
+        <p class="src">Sources : nommé sur l'acte de mariage de son fils Jean-Baptiste, Donzenac, 23 janvier 1902 (acte n° 3) ; dates et filiation d'après l'arbre Geneanet.</p>
+      </div>
+      <div class="union"><b>mariés le 22 novembre 1874 à Donzenac</b>acte n° 31</div>
+      <div class="person">
+        <h3>Marie Roche</h3>
+        <p class="dates">Née le 5 février 1852 à Donzenac (Corrèze)</p>
+        <p class="place">Domestique en 1874 ; sans profession en 1902, Donzenac</p>
+        <p class="note">Fille de <b>Baptiste Roche</b>, maçon, et de feue <b>Jeanne Bésanger</b>.</p>
+        <p class="src">Source : nommée sur l'acte de mariage de son fils Jean-Baptiste, Donzenac, 23 janvier 1902, acte n° 3 (Archives de la Corrèze).</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>Jean Fourche</h3>
+        <p class="dates">Mort à Chanteix (Corrèze) en mars 1893</p>
+        <p class="src">Source : nommé sur l'acte de mariage de sa fille Marie, Donzenac, 23 janvier 1902, acte n° 3 (Archives de la Corrèze).</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Marie Gimazane</h3>
+        <p class="dates">Vivante en 1902</p>
+        <p class="place">Sans profession, Saint-Germain-les-Vergnes (Corrèze)</p>
+        <p class="note">Présente et consentante au mariage de sa fille Marie, 23 janvier 1902.</p>
+        <p class="src">Source : nommée sur l'acte de mariage de sa fille Marie, Donzenac, 23 janvier 1902, acte n° 3 (Archives de la Corrèze).</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>Abraham Sarfati</h3>
+        <p class="dates">vers 1801 — 1868</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Sultana Oualid</h3>
+        <p class="dates">vers 1820 — 1886</p>
+        <p class="note">Six enfants connus : Jacob (1843), Yamena (1845), Eliaou (1846), Hanna (1849), Samuel (1853), Chabbah (1856).</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>Moshe Aouizerate</h3>
+        <p class="dates">vers 1825 — 1879</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Aziza Cohen-Niamia</h3>
+        <p class="dates">1831 — 1910</p>
+      </div>
+    </div>
+  </div>
+  <p class="src" style="border:0;margin-top:12px">Source pour cette génération : arbre généalogique en ligne (Geneanet), à recouper avec les actes conservés aux Archives nationales d'outre-mer.</p>
+</section>
+
+<section class="gen" id="gen6">
+  <div class="ghead"><span class="gnum">Génération 6</span><h2 class="grel">Génération suivante : Relhier et Aouizerate</h2></div> <a class="up" href="#top">↑ sommaire</a>
+  <p class="chain"><b>Chemin depuis AV :</b> … → Jean Relhier → <b>Antoine Relhier et Toinette Gauteyrie</b> (cette génération). Branche algérienne : … → Moshe Aouizerate → <b>Michael Aouizerate et Djermouma Sabbah</b> ; … → Aziza Cohen-Niamia → <b>David Cohen-Niamiah et Yamina Cohen-Neamia</b>.</p>
+  <div class="row">
+    <div class="pair">
+      <div class="person">
+        <h3>Antoine Relhier</h3>
+        <p class="dates">13 février 1817, Allassac (Corrèze) — mort à Donzenac</p>
+        <p class="place">Tisserand</p>
+        <p class="note">Père de Jean Relhier (1844). Enfants connus : Jean (1844), Jeanne (1850), Marguerite (1852), Jean-Baptiste (1856–1927).</p>
+        <p class="src">Source : arbre généalogique en ligne (Geneanet), à recouper avec les actes de Corrèze.</p>
+      </div>
+      <div class="union"><b>mariés en 1844</b></div>
+      <div class="person">
+        <h3>Toinette Gauteyrie</h3>
+        <p class="dates">Dates inconnues (mariée en 1844)</p>
+        <p class="src">Source : arbre généalogique en ligne (Geneanet).</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>Michael Aouizerate</h3>
+        <p class="dates">vers 1797 — 1867</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Djermouma Sabbah</h3>
+        <p class="dates">vers 1795 — 1872</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>David Cohen-Niamiah</h3>
+        <p class="dates">vers 1813 — 1872</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Yamina Cohen-Neamia</h3>
+        <p class="dates">vers 1816 — 1867</p>
+      </div>
+    </div>
+  </div>
+  <p class="src" style="border:0;margin-top:12px">Sources : arbre généalogique en ligne (Geneanet) pour les dates ; actes de Corrèze pour la branche Relhier.</p>
+</section>
+
+<section class="gen" id="gen7">
+  <div class="ghead"><span class="gnum">Génération 7</span><h2 class="grel">Les générations du XVIII<sup>e</sup> siècle</h2></div> <a class="up" href="#top">↑ sommaire</a>
+  <p class="chain"><b>Chemin depuis AV :</b> … → Antoine Relhier → <b>Jean Relhier et Madeleine Porcher</b> (cette génération), et les couples du XVIII<sup>e</sup> siècle de la branche Aouizerate.</p>
+  <div class="row">
+    <div class="pair">
+      <div class="person">
+        <h3>Jean Relhier</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Père d'Antoine Relhier (1817).</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Madeleine Porcher</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Mère d'Antoine Relhier (1817).</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>Benjamin Aouizerate</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Père de Michael Aouizerate.</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Rachel Doukhan</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Mère de Michael Aouizerate.</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>Joseph Sabbah</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Père de Djermouma Sabbah.</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Djorha Bchitou</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Mère de Djermouma Sabbah.</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="person">
+        <h3>Eliaou Oualid</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Père de Sultana Oualid.</p>
+      </div>
+      <div class="union"><b>mariés</b></div>
+      <div class="person">
+        <h3>Yamna Cohen</h3>
+        <p class="dates">XVIII<sup>e</sup> siècle</p>
+        <p class="note">Mère de Sultana Oualid.</p>
+      </div>
+    </div>
+  </div>
+  <p class="src" style="border:0;margin-top:12px">Source : arbre généalogique en ligne (Geneanet), qui donne les noms sans dates et s'arrête là. Michael Aouizerate étant né vers 1797 et Djermouma Sabbah vers 1795, ces trois couples appartiennent à la seconde moitié du XVIII<sup>e</sup> siècle.</p>
+</section>
+
+<section class="stories" id="recits">
+  <h2>Récits, lieux et souvenirs</h2>
+  <p class="sub">Les histoires, les lieux et les détails de famille recueillis auprès d'AV et de Noucka les 21 et 22 décembre 2026, avec le renvoi vers la génération et la fiche concernées. Ce qui vient d'un récit est marqué « récit » : ce n'est pas une date d'acte.</p>
+  <div class="sgrid">
+
+    <div class="story">
+      <h3>La maison de La Varenne, en Touraine</h3>
+      <p>Jean René Relhier a acheté une maison de campagne à <b>La Varenne, en Touraine</b> (Indre-et-Loire) pendant la Seconde Guerre mondiale. Noucka dit « mes parents pendant la guerre avaient acheté une maison ».</p>
+      <p>La maison était gardée par <b>Monsieur et Madame Jaumin</b> (orthographe à vérifier), qui logeaient dans une dépendance qui ressemble à une vraie maison.</p>
+      <p>C'est là qu'a été prise la photo de Noucka enfant avec la chèvre, vers 1944–1947.</p>
+      <p class="who">Récit : AV, 22 décembre 2026. Voir <a href="#gen3">génération 3</a> et la <a href="#photos">photo de la chèvre</a>. Plusieurs hameaux s'appellent La Varenne en Touraine ; la commune exacte reste à trouver.</p>
+    </div>
+
+    <div class="story">
+      <h3>La Varenne-Saint-Hilaire, un autre lieu</h3>
+      <p><b>La Varenne-Saint-Hilaire</b> (Val-de-Marne) est un autre endroit, en dehors de Paris, à l'est, juste à l'est de Créteil selon Noucka. Noucka et Jean-Claude y ont vécu environ dix ans, quand leur fille Marie-Laure était petite.</p>
+      <p>C'est un lieu différent de la maison de Touraine achetée par Jean René.</p>
+      <p class="who">Récit : AV, 22 décembre 2026. Voir <a href="#gen2">génération 2</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Lucienne, et non Védastine</h3>
+      <p>À l'état civil, son premier prénom est <b>Védastine</b>. Mais elle se faisait appeler <b>Lucienne</b> : c'est le prénom que la famille emploie, et celui qui figure sur son acte de naissance de 1900 sous la forme « Védastine Lucienne Boutin ».</p>
+      <p class="who">Récit : AV, 22 décembre 2026. Voir <a href="#gen3">génération 3</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Antoine Relhier et Marie, marraine de Noucka</h3>
+      <p>Jean-Baptiste Relhier avait un frère, <b>Antoine Relhier</b>, marié à <b>Marie</b>. Le couple n'a jamais pu avoir d'enfant. Marie était la <b>marraine de Noucka</b>.</p>
+      <p class="who">Récit : Noucka, 22 décembre 2026. Voir <a href="#gen4">génération 4</a> (fiche de Jean-Baptiste) et <a href="#gen2">génération 2</a> (fiche de Noucka).</p>
+    </div>
+
+    <div class="story">
+      <h3>Xavier Bremont, demi-frère de Marie-Laure</h3>
+      <p>Xavier Bremont est le fils de Jean-Claude, né d'une autre union que celle avec Noucka. Il est donc le demi-frère de Marie-Laure du côté de son père.</p>
+      <p>Noucka ne cite qu'un frère de Jean-Claude, dont elle a oublié le prénom, et dit qu'il « ne comptait pas » ; Jean-Claude avait un caractère très spécial et était un peu fâché avec tout le monde.</p>
+      <p>On le voit sur la photo de la maternité de 1969, penché sur le berceau de sa petite sœur nouveau-née.</p>
+      <p class="who">Récit : AV, 22 décembre 2026. Voir <a href="#gen2">génération 2</a> et la <a href="#photos">galerie</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Maria Fourche, « de souche asiatique »</h3>
+      <p>Noucka décrivait Maria Fourche comme « de souche asiatique » et disait qu'elle avait appris le français à l'âge adulte. La feuille manuscrite note par ailleurs « trois cousins Fourche de la génération de Noucka ».</p>
+      <p class="who">Récit : Noucka (enregistrement du 21 décembre 2026) et feuille manuscrite d'AV. Voir <a href="#gen4">génération 4</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Le garagiste de Paris</h3>
+      <p>Dans le fichier des électeurs de Paris (index Geneanet), Jean René Relhier est inscrit comme né en 1904 à Donzenac et exerçant la profession de <b>garagiste</b>.</p>
+      <p class="who">Index en ligne ; à confirmer sur l'image. Voir <a href="#gen3">génération 3</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Le frère cadet de Jean-Claude</h3>
+      <p>Noucka a dit que Jean-Claude avait un frère, <b>plus jeune que lui</b>. Ce frère n'est donc pas Albert Sarfati, né en 1921 (six ans avant Jean-Claude) ; son nom reste à trouver.</p>
+      <p class="who">Récit : Noucka, 22 décembre 2026. Voir <a href="#gen2">génération 2</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Le nom Gimazane</h3>
+      <p>Le nom de Marie Gimazane (génération 5) est un nom rare, presque uniquement corrézien. Il correspond au nom d'un lieu : Gimmazannes, ancien château féodal détruit, commune de Lanobre (Cantal), écrit « Gimasanes » en 1781 et « Gimazane » en 1790. Le lien exact avec notre famille reste à prouver.</p>
+      <p class="who">Dictionnaire topographique du Cantal (1897) ; fichier INSEE. Voir <a href="#gen5">génération 5</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Les enregistrements du 21 décembre 2026</h3>
+      <p>Deux enregistrements ont été faits à Genève le 21 décembre 2026, une conversation avec Noucka et Robert. Ils sont la source de la plupart des récits de cette page : prénoms, dates, lieux, frères et sœurs, anecdotes.</p>
+      <p class="who">Source orale principale de cette page.</p>
+    </div>
+
+    <div class="story">
+      <h3>La feuille manuscrite d'AV</h3>
+      <p>Le point de départ du travail est une feuille écrite à la main par AV, avec « AV/ML » en haut, les noms et les dates de mémoire, la mention « (Védastine) Lucienne Boutin, 1900–1978, Normande », « né 1904-1974, décédé le 22.07.1974 à 69/70 ans, Corrèze », et la note « 10 ans / La Varenne ».</p>
+      <p class="who">Document de travail d'AV ; chaque élément a ensuite été vérifié sur acte ou sur index quand c'était possible.</p>
+    </div>
+
+    <div class="story">
+      <h3>Pourquoi Jean-Claude a pris le nom de Brémont</h3>
+      <p>Jean-Claude est né Sarfati. Il a ensuite choisi de porter le nom de sa mère, Brémont, « parce que les Juifs n'étaient pas très aimés » à l'époque.</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen2">génération 2</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Noucka et Jean-Claude : dix ans, puis le divorce</h3>
+      <p>Ils ont été mariés environ dix ans, puis divorcés. Noucka dit que le couple était « disloqué » très vite et que « on n'aurait jamais dû se marier » : un événement a précipité les choses alors qu'elle attendait Marie-Laure, et elle a compris que leurs façons de penser étaient trop différentes.</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen2">génération 2</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Le grand-père au visage d'Algérien</h3>
+      <p>Noucka se rappelle la photographie du grand-père de Jean-Claude : barbe blanche, très droit, très mince, « beaucoup d'allure », avec le visage d'un Algérien. La famille vivait dans le sud de l'Algérie, et les ancêtres encore plus au sud. Elle les dit « pieds-noirs ».</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen4">génération 4</a> et <a href="#gen5">génération 5</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Maria Fourche : le coup de foudre et les leçons de français</h3>
+      <p>Jean-Baptiste Relhier venait d'une famille « plutôt intellectuelle et de commerçants ». Maria Fourche, elle, venait de gens sans études, qui travaillaient dans une grande ferme. Il a eu le coup de foudre, a compris son intelligence, et l'a épousée. Adulte, elle a pris des cours particuliers pour apprendre à lire et à écrire le français. Noucka : « une femme qui avait beaucoup d'allure ».</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen4">génération 4</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>« On n'avait pas le droit de parler à table »</h3>
+      <p>Noucka explique ainsi le peu qu'elle sait de ses grands-parents : à table, les enfants n'avaient pas le droit de parler, et on n'osait pas poser de questions. C'est pour cela que tant de prénoms et de dates lui échappent aujourd'hui.</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026.</p>
+    </div>
+
+    <div class="story">
+      <h3>Noucka s'appelait Marie</h3>
+      <p>Enfant, on l'appelait Marie. À l'adolescence, ses amis l'ont appelée Anne, et personne ne l'a plus appelée Marie ensuite. Son nom complet à l'état civil est Anne-Marie Yolande Relhier.</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen2">génération 2</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Les Pousset : un nom que la famille ne reconnaît pas</h3>
+      <p>Noucka dit ne connaître « aucun Pousset » dans sa famille et soupçonne Marie-Laure d'avoir inventé ce nom. Pourtant l'acte de décès de Suzanne Brémont (1981) nomme sa mère <b>Eugénie Eulalie Pousset</b> : le nom est donc réel, et c'est le souvenir familial qui manquait. Marie-Laure parlait aussi d'origines « peut-être russes ».</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026 ; acte de décès Paris 5e, 1981, acte n° 70. Voir <a href="#gen4">génération 4</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Suzanne Brémont, la belle-mère</h3>
+      <p>Noucka n'a « jamais eu une conversation intéressante » avec sa belle-mère Suzanne Brémont, qu'elle décrit comme peu sympathique et peu ouverte à la conversation.</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen3">génération 3</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Lucienne avait quatre ans de plus que son mari</h3>
+      <p>Lucienne Boutin était née en 1900, Jean René Relhier en 1904. Il est mort le 22 juillet 1974, dix jours avant ses soixante-dix ans, ce que Noucka souligne : « il est mort jeune ».</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen3">génération 3</a>.</p>
+    </div>
+
+    <div class="story">
+      <h3>Le grand-père « gâteux » vu une seule fois</h3>
+      <p>Noucka n'a vu qu'une fois son grand-père paternel (le père de Lucienne, Maximilien Boutin), alors qu'elle était toute petite ; elle le trouvait « un peu gâteux » et n'a gardé aucun souvenir de conversation avec lui.</p>
+      <p class="who">Récit : Noucka, 21 décembre 2026. Voir <a href="#gen4">génération 4</a>.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="gallery" id="photos">
+  <h2>Photographies de famille</h2>
+  <p class="sub">Neuf épreuves reçues le 22 décembre 2026. Les personnes sont nommées par AV ; les dates sont des estimations tirées des tirages et des vêtements.</p>
+  <div class="grid">
+    <figure><img src="attachments/relhier-fourche-noucka-brother-c1945.jpg" alt="Jean-Baptiste Relhier et Maria Fourche avec Noucka et Hubert Relhier">
+      <figcaption><b>Jean-Baptiste Relhier et Maria Fourche</b> avec Noucka et Hubert Relhier.<span class="d">Vers 1946 · seule photo de cette génération</span></figcaption></figure>
+    <figure><img src="attachments/relhier-boutin-lucienne-jean-rene-c1950.jpg" alt="Lucienne Boutin et Jean René Relhier">
+      <figcaption><b>Lucienne (Védastine) Boutin et Jean René Relhier</b>.<span class="d">Vers 1945–1955</span></figcaption></figure>
+    <figure><img src="attachments/noucka-child-with-goat-c1945.jpg" alt="Noucka enfant avec une chèvre">
+      <figcaption><b>Noucka enfant</b>, avec une chèvre, à La Varenne, en Touraine, dans la maison achetée par Jean René pendant la guerre.<span class="d">Vers 1944–1947</span></figcaption></figure>
+    <figure><img src="attachments/noucka-studio-portrait.jpg" alt="Noucka, portrait de studio">
+      <figcaption><b>Noucka</b>, portrait de studio.<span class="d">Vers 1963–1968</span></figcaption></figure>
+    <figure><img src="attachments/noucka-xavier-bremont-marie-laure-newborn-1969.jpg" alt="Noucka, Xavier Bremont et Marie-Laure nouveau-née">
+      <figcaption><b>Noucka, Xavier Bremont et Marie-Laure nouveau-née</b>, à la maternité. Xavier, demi-frère de Marie-Laure, découvre sa petite sœur.<span class="d">1969</span></figcaption></figure>
+    <figure><img src="attachments/noucka-jean-claude-marie-laure-table.jpg" alt="Noucka, Jean-Claude et Marie-Laure à table">
+      <figcaption><b>Noucka, Jean-Claude et Marie-Laure</b> à table, un jour de fête.<span class="d">Vers 1974 · même repas que les trois suivantes</span></figcaption></figure>
+    <figure><img src="attachments/noucka-marie-laure-table-laughing.jpg" alt="Noucka et Marie-Laure riant à table">
+      <figcaption><b>Noucka et Marie-Laure</b>, le même jour.<span class="d">Même repas</span></figcaption></figure>
+    <figure><img src="attachments/noucka-marie-laure-dessert.jpg" alt="Noucka et Marie-Laure, le dessert">
+      <figcaption><b>Noucka et Marie-Laure</b>, le plat de dessert.<span class="d">Même repas</span></figcaption></figure>
+    <figure><img src="attachments/noucka-marie-laure-kiss.jpg" alt="Marie-Laure embrassant Noucka">
+      <figcaption><b>Marie-Laure embrasse Noucka</b>.<span class="d">Même repas</span></figcaption></figure>
+  </div>
+</section>
+
+<div class="todo" id="todo">
+  <h2>À compléter ensemble</h2>
+  <ul>
+    <li>Le prénom du frère cadet de Jean-Claude, et ce qu'était Albert Sarfati (1921–1992) pour la famille.</li>
+    <li>Hubert Relhier : son lieu de naissance.</li>
+    <li>La photo avec la chèvre : quelle commune de Touraine exactement (La Varenne, Indre-et-Loire) ?</li>
+    <li>Jean Relhier et Marie Roche : leur mariage (Donzenac, 1874) et la naissance de Jean-Baptiste (1878) ; les parents de Jean Fourche et de Marie Gimazane.</li>
+    <li>Maximilien Boutin et Louise Gilles : leur mariage (20 juillet 1891, lieu à confirmer) et leurs actes de naissance (Eure, vers 1865-1867).</li>
+  </ul>
+</div>
+
+<footer>
+  <b>Sources.</b> Archives de Paris, état civil numérisé : 5<sup>e</sup> arrondissement, décès 1981, cote 5D 320, acte 70 ; 7<sup>e</sup> arrondissement, décès 1974, cote 7D 281, acte 763. Fichier des décès de l'INSEE (deces.matchid.io). Geneanet, « L'Arbre des Familles Juives d'Algérie » (dgordon). Artprice, askART, MutualArt et productions-sarfati.fr pour Albert Sarfati. Enregistrements et transcriptions des 21 et 22 décembre 2026. <br>
+  <b>Photos.</b> Neuf épreuves reçues le 22 décembre 2026, identifiées par AV, sans inscription lisible sur les tirages ; datations estimées. Fichiers dans <code>attachments/</code>. <br>
+  <b>Note.</b> Les générations suivent l'orientation de la feuille manuscrite d'AV. Le détail des sources et les points ouverts sont dans la note « Maternal family tree » du coffre Hearth.
+</footer>
+<script>
+  (function(){
+    function fit(){
+      var n=document.querySelector('nav.toc');
+      if(n){document.documentElement.style.setProperty('--navh', n.offsetHeight+'px');}
+    }
+    fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+    document.querySelectorAll('nav.toc a').forEach(function(a){
+      a.addEventListener('click', function(){ setTimeout(fit, 60); });
+    });
+  })();
+</script>
+
+
+</div>
+</body>
+</html>
